@@ -1,0 +1,233 @@
+/* Global Styles */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  min-height: 100vh;
+  color: #2c3e50;
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.App {
+  width: 100%;
+  max-width: 900px;
+  background-color: white;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  padding: 40px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  color: #3498db;
+}
+
+header p {
+  color: #7f8c8d;
+}
+
+/* Search Box Container */
+.controls {
+  margin-bottom: 30px;
+}
+
+.search-box {
+  width: 100%;
+  padding: 12px 20px;
+  border: 2px solid #edeff2;
+  border-radius: 10px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+  outline: none;
+}
+
+.search-box:focus {
+  border-color: #3498db;
+}
+
+/* Layout Split: Form on top, Tasks below */
+.task-form {
+  background-color: #f8f9fa;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 40px;
+  border: 1px solid #e9ecef;
+}
+
+.task-form h3 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group.full-width {
+  grid-column: span 2;
+}
+
+.form-group label {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #5d6d7e;
+}
+
+.form-group input, 
+.form-group select, 
+.form-group textarea {
+  padding: 10px;
+  border: 1px solid #dcdde1;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  outline: none;
+  transition: all 0.3s;
+}
+
+.form-group input:focus, 
+.form-group select:focus, 
+.form-group textarea:focus {
+  border-color: #3498db;
+  box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.1);
+}
+
+.btn-row {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.btn {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: transform 0.2s, opacity 0.2s;
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+
+.btn-add {
+  background-color: #3498db;
+  color: white;
+  flex: 1;
+}
+
+.btn-cancel {
+  background-color: #bdc3c7;
+  color: white;
+}
+
+/* Task List Styles */
+.task-list-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #f1f2f6;
+}
+
+.task-items-container {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 15px;
+}
+
+.task-item {
+  background-color: white;
+  padding: 20px;
+  border: 1px solid #edeff2;
+  border-radius: 12px;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.task-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+/* Priority Borders */
+.high-priority { border-left: 6px solid #e74c3c; }
+.medium-priority { border-left: 6px solid #f39c12; }
+.low-priority { border-left: 6px solid #2ecc71; }
+
+.task-item h3 {
+  margin: 0 0 10px 0;
+  display: flex;
+  justify-content: space-between;
+}
+
+.completed-text {
+  text-decoration: line-through;
+  color: #bdc3c7;
+}
+
+.task-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 15px;
+  font-size: 0.85rem;
+  color: #7f8c8d;
+}
+
+.info-tag {
+  background-color: #f1f2f6;
+  padding: 4px 10px;
+  border-radius: 20px;
+}
+
+.task-desc {
+  font-size: 0.9rem;
+  color: #5d6d7e;
+  margin-bottom: 15px;
+  line-height: 1.4;
+}
+
+.task-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.action-btn {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: none;
+  font-size: 0.85rem;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.btn-done { background-color: #2ecc71; color: white; }
+.btn-edit { background-color: #f1c40f; color: #2c3e50; }
+.btn-del { background-color: #e74c3c; color: white; }
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}
